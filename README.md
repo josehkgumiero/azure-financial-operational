@@ -1,5 +1,9 @@
 # Azure Financial Operational
 
+# Projeto
+
+O acesso ao projeto está disponível no link: [Documento FinOps](FinOps.docx)
+
 # Resumo
 
 Este projeto apresenta uma análise estruturada dos principais conceitos, práticas e ferramentas relacionados à disciplina de FinOps e ao gerenciamento de custos na Microsoft Azure. O conteúdo aborda os fundamentos de Cloud Pricing, fatores que influenciam os custos dos serviços em nuvem, utilização do Azure Cost Management e Billing, princípios organizacionais de governança financeira e os pilares que sustentam a maturidade em Cloud Cost Management.
