@@ -1,4 +1,4 @@
-# Operações Financeiraas na Azure
+# Operações Financeiras na Azure
 
 # Projeto
 
